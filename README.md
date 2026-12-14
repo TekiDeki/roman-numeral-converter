@@ -4,7 +4,7 @@ Convert between Arabic and Roman numerals - no upload, no server.
 
 Or visit the live version: https://tekideki.github.io/roman-numeral-converter/
 
-Source: https://github.com/TekiDeki/Roman-Numeral-Converter
+Source: https://github.com/TekiDeki/roman-numeral-converter
 
 ## Features
 
